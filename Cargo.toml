@@ -1,0 +1,13 @@
+[package]
+name = "dehydro"
+version = "0.1.0"
+edition = "2024"
+
+authors = ["Kostiantyn Potapenko"]
+description = "Zero-allocation embedded JS/TS scripting VM with hot-reload for Rust."
+repository = "https://github.com/kostDev/dehydro"
+license = "MIT"
+keywords = ["javascript", "typescript", "scripting", "vm", "hot-reload"]
+categories = ["compilers", "engines", "embedded"]
+
+[dependencies]
